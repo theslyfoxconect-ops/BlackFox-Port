@@ -1,0 +1,93 @@
+name: 🐛 Bug report
+description: Report a bug in a BlackFox Port game
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! 🦊 A complete report gets fixed much faster.
+        Please export the diagnostic file **after playing 10–30 minutes and reproducing the bug in the same session** — a log exported without playing is empty.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - Graveyard Keeper 2
+        - Graveyard Keeper 1
+        - CRACK
+        - Travellers Rest
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Exact port version
+      placeholder: "Example: GK2 1.013.4 RC85 / GK1 0.3.33 / CRACK RC20"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: "Example: POCO F7, Galaxy A34, realme 8i"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "Example: Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: preset
+    attributes:
+      label: Graphics preset
+      options:
+        - Light / Minimum
+        - Medium / Balanced
+        - High / Quality
+        - Ultra
+    validations:
+      required: true
+  - type: dropdown
+    id: api
+    attributes:
+      label: Graphics API
+      options:
+        - Vulkan
+        - OpenGL ES
+    validations:
+      required: true
+  - type: dropdown
+    id: input_method
+    attributes:
+      label: Input method
+      options:
+        - Touch
+        - Controller
+        - Keyboard / mouse
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens?
+      description: Describe the bug and the exact steps to reproduce it. Does it happen every time?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or video
+      description: Drag and drop a screenshot or short video of the problem here.
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic file
+      description: Attach the diagnostic file exported after playing 10–30 minutes and reproducing the bug in the same session.
+    validations:
+      required: false
