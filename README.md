@@ -4,24 +4,29 @@
 
 ### Bringing PC games to Android
 
-Free, unofficial Android ports by **Blackfox**, made to stay faithful to the original games: same identity, content, mechanics, economy and progression.
+Free, unofficial Android ports by **Blackfox**, made to stay faithful to the original games: same identity, content, mechanics, economy and progression — with touch controls designed for each game, performance proportional to your screen, and multiplayer that brings people together on mobile.
 
 [![Telegram Channel](https://img.shields.io/badge/Telegram-Official%20Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BlackFoxPorts)
-[![Telegram Group](https://img.shields.io/badge/Telegram-Community%20Group-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blackfoxport)
 [![Discord](https://img.shields.io/badge/Discord-BlackFox%20Port-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/fakbymHEHm)
 
 </div>
 
 ---
 
-## 🎮 Current ports
+## 🎮 Projects
 
-| Game | Android version | Status |
+| Project | Current version | Status |
 | --- | --- | --- |
-| **Graveyard Keeper 2** | 1.013.4 RC85 | ✅ Released |
-| **Graveyard Keeper 1** | 0.3.33 | ✅ Released |
-| **CRACK** | RC20 | ✅ Released |
+| **Graveyard Keeper 2** | 1.013.4 RC99 | ✅ Released — RC100 in testing (tutorial flag / first battle) |
+| **Graveyard Keeper 1** | 0.3.39 | ✅ Released |
+| **CRACK** | RC22 | ✅ Released |
+| **BlackFox Save Editor** (GK1 + GK2) | 0.9.3 | ✅ Released — accessibility/UX update in progress |
+| **Drunken Goddess Reflux** | — | 🛠️ In development (Unity rebuild, contextual touch controls) |
 | **Travellers Rest** | — | 🛠️ In production |
+| **Dressmaker** | — | 🛠️ In development (parallel project) |
+| **Future ports** | — | 🗳️ Chosen by community poll — small games between the big ones |
+
+> This repository is the project's public page. It contains **no game files, no APKs and no game assets**. All games belong to their respective owners; BlackFox Port is an unofficial fan project proving authorship and development progress.
 
 ## ⬇️ Downloads
 
@@ -29,63 +34,35 @@ Downloads are published **only** on the official Telegram channel:
 
 👉 **https://t.me/BlackFoxPorts**
 
-There are no APK files in this repository, and no other website is an official download source. If you find a BlackFox Port APK somewhere else, it was not published by Blackfox.
+There are no APK files in this repository, and no other website is an official download source. Copies found elsewhere (for example APKVision) are old versions we cannot update — the newest version is always on our Telegram channel. Updating over an existing installation preserves your save.
 
-Updating over an existing installation preserves your save.
+## 🛠️ How we work
+
+- **Faithful first:** identity, content, mechanics, economy and progression stay as the original.
+- **Touch designed per game:** contextual controls that appear only when needed, large subtitles, layouts proportional to every screen — nobody gets stuck on a screen without a close/back button.
+- **Performance with evidence:** render resolution proportional to the real screen (no 1080p rendering on a 720p display), FPS capped by the panel's real refresh rate, anti-shimmering kept, optimization measured before/after on real devices (Adreno, Mali and more, Vulkan and OpenGL ES 3).
+- **Many producing, one compiling at a time:** several development fronts in parallel, one build queue prioritized by severity and community reports.
+- **Bugs from evidence:** photos, videos and reports from the community drive the fix queue; a fix is only called fixed after validation on Android and reporter confirmation.
 
 ## 💬 Community
 
 - 📣 Official channel (downloads and announcements): https://t.me/BlackFoxPorts
 - 🦊 Community group (changelogs, bug reports, dynamics): https://t.me/blackfoxport
-- 🎧 Discord (voice, screen sharing for live bug analysis, music and events): https://discord.gg/fakbymHEHm
+- 🎧 Discord: https://discord.gg/fakbymHEHm
 
 English is preferred in the community, but not mandatory — write in your own language.
 
-## 📱 Minimum requirements
-
-Reaching the menu does not mean the game will run well. The world is the heavy part.
-
-**Graveyard Keeper 2**
-- 3 GB RAM: below the minimum — the game may be closed by Android while loading.
-- 4 GB RAM: floor. Use the Light preset, 30 FPS, and close other apps.
-- 6 GB RAM: honest minimum for a good experience.
-- 8 GB RAM or more: recommended.
-
-**Graveyard Keeper 1**
-- 4 GB RAM is the floor, not comfort. Lower presets help the GPU, but they do not create RAM.
-
-Tips that actually help: close music, WhatsApp and browser before playing; clear the app **cache** only (never clear app data — that deletes your save); restart the phone if it has been on for days.
-
 ## 🐛 Reporting a bug
 
-A good bug report gets fixed faster. Always include:
-
-1. Game and exact port version (for example: GK2 1.013.4 RC85)
-2. Device model and Android version
-3. Graphics preset and API (Vulkan or OpenGL ES)
-4. Screenshot or video of the problem
-5. Diagnostic file exported **after playing 10–30 minutes and reproducing the bug in the same session** — a log exported without playing is empty and does not help
-
-You can report in the Telegram group, on Discord, or open an [issue here on GitHub](../../issues/new/choose).
-
-## 📚 Guides
-
-- [FAQ](FAQ.md)
-- [Changelog](CHANGELOG.md)
-- [Graveyard Keeper 1 — Save File Guide](docs/gk1-save-guide.md)
+Include: game and exact port version, device model and Android version, graphics preset and API (Vulkan or OpenGL ES), screenshot or video, and the diagnostic file exported **after reproducing the bug in the same session**. Report in the Telegram group, on Discord, or open an issue here.
 
 ## 📜 Community rules (summary)
 
-- Respect everyone. No insults.
-- No advertising, spam, sales, or third-party mods, hacks, mod menus or paid translations.
-- Downloads only from the official channel. No third-party APKs.
-- No adult, gore or illegal content, and never share personal data.
-- Never share your password or verification codes with anyone. Blackfox and the team will never ask for them.
-- New ports are chosen by community poll. There are no made-to-order ports and no release dates are promised.
+Respect everyone. No advertising, spam, sales, third-party mods/hacks/mod menus or paid translations. Downloads only from the official channel. No adult, gore or illegal content, and never share personal data or passwords. New ports are chosen by community poll; no made-to-order ports and no release dates promised.
 
 ## ❤️ Support the project
 
-The ports are free and will stay free. If you want to support Blackfox's work, supporter ranks and information are in the Telegram group, in the **Supporters & Ranks** topic.
+The ports are free and will stay free. Supporter ranks and information are in the Telegram group, in the **Supporters & Ranks** topic.
 
 ---
 
@@ -93,6 +70,6 @@ The ports are free and will stay free. If you want to support Blackfox's work, s
 
 🖤 **BlackFox Port — Bringing PC games to Android.**
 
-Unofficial fan project. All games belong to their respective owners.
+Unofficial fan project by Blackfox. All games belong to their respective owners.
 
 </div>
