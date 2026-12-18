@@ -1,16 +1,63 @@
-celula,prioridade,familia_gpu,api,ram_gb,tela,preset,cena,entrada,jogo,versao,estado,evidencia,pendencia
-P0-1,P0,Mali-G57,OpenGLES3,4,1340x800,Balanced,gameplay,touch,GK2,RC101,provada-mesa,tablet SM-X133 confortavel,medicao comparada pos-correcao GPU
-P0-2,P0,Mali-G57,Vulkan,4,1340x800,Light,gameplay,touch,GK2,RC94,medida,diagnostico tablet,comparar GLES3 mesma rota
-P0-3,P0,Adreno 610,Vulkan,6,1570x720,Balanced/Ultra,gameplay,touch,GK2,RC101,provada-mesa,realme C85,validacao comunidade
-P0-4,P0,Adreno 610,OpenGLES3,6,1570x720,Balanced,gameplay,touch,GK2,,pendente,,mesma rota do P0-3
-P0-5,P0,Mali-G610,Vulkan,8,2712x1220,Ultra,cidade-noite,touch,GK2,RC101,regressao-relatada,Clark ~19 FPS gargalo GPU,APK teste + confirmacao Clark
-P0-6,P0,Mali-G610,OpenGLES3,8,2712x1220,Ultra,cidade-noite,touch,GK2,RC101,pendente,,teste isolado pedido ao Clark
-P0-7,P0,Mali-G52,OpenGLES3,4,1600x720,Light/Balanced,gameplay,touch,GK1,0.3.39,relatada,Redmi 9 Bug 63,diagnostico pos-congelamento
-P0-8,P0,Mali-G68,OpenGLES3/Vulkan,8,2400x1080,Quality,gameplay,touch,GK2,RC93,medida,diagnostico comunidade,versao atual
-P0-9,P0,Adreno 710/730,Vulkan,8,2400x1080+,Quality/Ultra,gameplay,touch,GK2,RC85,medida,diagnosticos HONOR/tablet,versao atual
-P0-10,P0,Adreno 825+,Vulkan,12,2772x1280,Ultra,gameplay,touch,GK2,RC85,medida,diagnosticos Xiaomi,versao atual
-P0-11,P0,PowerVR GE8320/BXM,OpenGLES3,4,720p/1080p,Light/Balanced,gameplay,touch,todos,,sem-prova,,relator ou fazenda nuvem
-P0-12,P0,Xclipse,Vulkan/OpenGLES3,8,1080p,Balanced,gameplay,touch,todos,,sem-prova,,relator Samsung ou Remote Test Lab
-D-01,P0,Mali-G57,OpenGLES3,4,1340x800,Balanced,mapa+duelo+video,touch+controle,Drunken,RC1-teste,sem-prova-aparelho,matriz 40 especificada,provar celulas Drunken
-D-02,P0,Adreno 610,Vulkan,6,1570x720,Balanced,mapa+duelo+video,touch+controle,Drunken,RC1-teste,sem-prova-aparelho,matriz 40 especificada,provar celulas Drunken
-E-01,P0,qualquer,qualquer,4,pequena/paisagem/fonte1.3x,-,confirmacao+teclado,touch+TalkBack,Editor,0.9.6-qa,pendente,QA compilada sem prints,prints reais + aprovacao Blackfox
+celula,prioridade,escopo,jogo,versao_alvo,familia_gpu,api,ram_gb,tela_hz,preset,cena,entrada,estado,evidencia,diagnostico_completude,proxima_acao,responsavel
+P0-01,P0,base,todos,atual,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,gameplay-pesado,touch,validada-aparelho,tablet SM-X133 mesa GK2 confortavel swap alto,70,medicao comparada pos-correcao mesma rota,mesa
+P0-02,P0,base,todos,atual,Mali-G57,Vulkan,4,1340x800@90,Light,gameplay-pesado,touch,diagnosticada,diagnostico tablet GK2 RC94,60,comparar GLES3 mesma cena/save/rota,mesa
+P0-03,P0,base,todos,atual,Adreno 610,Vulkan,6,1570x720,Balanced/Ultra,gameplay-pesado,touch,validada-aparelho,realme C85 mesa GK2 RC97-RC101,70,validacao comunidade mesma versao,mesa
+P0-04,P0,base,todos,atual,Adreno 610,OpenGLES3,6,1570x720,Balanced,gameplay-pesado,touch,especificada,,0,mesma rota do P0-03,mesa
+P0-05,P0,base,GK2,proxima,Mali-G610,Vulkan,8,2712x1220,Ultra,cidade-noite,touch,regressao-relatada,Clark Bug 65 RC101 ~19 FPS gargalo GPU pior a noite,80,APK teste correcao GPU + confirmacao Clark,relator
+P0-06,P0,base,GK2,proxima,Mali-G610,OpenGLES3,8,2712x1220,Ultra,cidade-noite,touch,especificada,,0,teste isolado pedido ao Clark mesma cena,relator
+P0-07,P0,base,GK1,proxima,Mali-G52,OpenGLES3,4,2340x1080,Light/Balanced,taverna+nevoa,touch,relatada,Redmi 9 Bug 63 GK1 0.3.39 congela taverneiro,60,diagnostico pos-congelamento + reproducao,relator
+P0-08,P0,base,todos,atual,Mali-G68,OpenGLES3/Vulkan,8,2400x1080,Quality,gameplay-pesado,touch,diagnosticada,Xiaomi comunidade GK2 RC93 gargalo GPU,60,repetir na versao atual,comunidade
+P0-09,P0,base,todos,atual,Adreno 710/730,Vulkan,8,2400x1080+,Quality/Ultra,gameplay-pesado,touch,diagnosticada,HONOR Adreno 710 + tablet Adreno 730 GK2,60,repetir na versao atual,comunidade
+P0-10,P0,base,todos,atual,Adreno 825+,Vulkan,12,2772x1280,Ultra,gameplay-pesado,touch,diagnosticada,Xiaomi comunidade GK2 Ultra Vulkan,60,repetir na versao atual teto fidelidade,comunidade
+P0-11,P0,base,todos,atual,PowerVR GE8320/BXM,OpenGLES3,4,720p/1080p,Light/Balanced,gameplay,touch,sem-prova,,0,relator comunidade ou fazenda nuvem,comunidade
+P0-12,P0,base,todos,atual,Xclipse,Vulkan/OpenGLES3,8,1080p,Balanced,gameplay,touch,sem-prova,,0,relator Samsung ou Samsung Remote Test Lab,comunidade
+GK2-01,P0,jogo,GK2,proxima,Mali-G610,Vulkan,8,2712x1220,Ultra,cidade-noite,touch,corrigida-fonte,Bug 65 orcamento iluminacao G610 + aniso + atlas ASTC no fonte,80,compilar APK teste + Clark confirma,mesa+relator
+GK2-02,P0,jogo,GK2,proxima,Adreno 610,OpenGLES3,4,tablet,Light/Balanced,gameplay-longo,touch,regressao-relatada,Anananimov Bug 66 MatePad SE 4GB crashes low memory RC101,70,teste Vulkan Light/Balanced 30FPS + diagnostico 10-15min,relator
+GK2-03,P0,jogo,GK2,proxima,qualquer,qualquer,8,1080p+,Ultra,fornalha-alimentos,touch,corrigida-fonte,trava por item 46 receitas no fonte StormBanee OnePlus 15R Android17 Ultra OpenGL,70,APK teste + StormBanee confirma item a item,mesa+relator
+GK2-04,P0,jogo,GK2,proxima,qualquer,Vulkan/GLES3,6,60/90/120Hz,qualquer,gameplay,touch,corrigida-fonte,cap FPS pelos Hz reais no fonte,50,APK teste painel 60/90/120 sem FPS invisivel,mesa
+GK2-05,P0,jogo,GK2,atual,qualquer,qualquer,4,qualquer,Balanced,tutorial-primeira-batalha,touch,confirmada-relator,bandeira RC101 confirmada iskandaryan + Sakir + Anananimov,60,fechar confirmacoes restantes A/Chyrt,comunidade
+GK2-06,P1,jogo,GK2,atual,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,igreja+lago,touch,especificada,,0,mesma rota igreja/lago FPS p95 + excecoes,mesa
+GK1-01,P0,jogo,GK1,proxima,Mali-G52,OpenGLES3,4,2340x1080,Light,taverna,touch,diagnosticada,Bug 63 hipotese pressao memoria sem causa provada,60,reproduzir com diagnostico completo,mesa+relator
+GK1-02,P0,jogo,GK1,atual,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,tablet-botoes,touch,corrigida-fonte,cap fisico 72dp botoes tablet no fonte,40,compilar + provar SM-X133 + relator,mesa
+GK1-03,P1,jogo,GK1,atual,Adreno 610,Vulkan,6,1570x720,Medium,nevoa-jogo-novo,touch,especificada,,0,confirmar nevoa/tab Espiritualismo/textos NPC 0.3.39,comunidade
+GK1-04,P1,jogo,GK1,atual,qualquer,qualquer,4,qualquer,Low,save-compartilhar,touch,relatada,Bug 61 compartilhar save nao abre lista,30,relator confirma fluxo editor,relator
+CRACK-01,P0,jogo,CRACK,proxima,Adreno 610,Vulkan,6,1570x720,padrao,gameplay,touch,validada-aparelho,RC22 instalou C85 gameplay pendente,40,gameplay completo + controles,mesa
+CRACK-02,P0,jogo,CRACK,proxima,qualquer,qualquer,4,4:3,padrao,painel-edicao,touch,corrigida-fonte,painel 4:3 + ExitStation no fonte,40,compilar + render/aparelho 4:3,mesa
+CRACK-03,P1,jogo,CRACK,atual,qualquer,qualquer,4,16:9,padrao,LAN-teclado,touch+teclado,especificada,,0,campo IP sobe acima teclado real,mesa
+CRACK-04,P1,jogo,CRACK,atual,qualquer,qualquer,4,16:9,padrao,gameplay,controle,especificada,,0,Xbox/PlayStation/generico identificados,mesa
+DRU-01,P0,jogo,Drunken,RC-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,splash+menu,touch,relatada,tablet RC1 parcial splash/menu divergentes nao aprovada,60,corrigir fonte + retestar tela a tela vs PC,mesa
+DRU-02,P0,jogo,Drunken,RC-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,duelo,touch,relatada,tablet RC1 duelo divergencias graves nao aprovada,60,arte/regras originais + retestar vs PC,mesa
+DRU-03,P0,jogo,Drunken,RC-jogavel,Mali-G57,Vulkan,4,1340x800@90,Balanced,exploracao-mapa,touch,especificada,mapa integrado nao alcancado no fluxo tablet,30,fluxo menu-duelo-exploracao + joystick/camera,mesa
+DRU-04,P0,jogo,Drunken,RC-jogavel,Adreno 610,Vulkan,6,1570x720,Balanced,mapa+duelo+video,touch,especificada,matriz Drunken 40 especificada 0 provada,0,provar fluxo completo Adreno,mesa
+DRU-05,P0,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,720p/1080p,padrao,video-original,touch,especificada,video original sem compressao regra definida,0,decoder Mali/Adreno FPS/temperatura/proporcao,mesa
+DRU-06,P0,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,config+pause,touch,relatada,tablet config/pause esqueleto nao original,50,integrar telas originais + retestar,mesa
+DRU-07,P1,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,save-continuar,touch,especificada,,0,save/reabrir/continuar sem perda,mesa
+DRU-08,P1,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,gameplay,controle,especificada,controle modelo/testes 0 validado aparelho,30,Xbox/PlayStation/generico fisico,mesa
+TRV-01,P0,jogo,Travellers,primeira-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,menu+gameplay,touch,sem-prova,menu real reconstruido sem prova Mali jogavel,20,nao anunciar sem celula Mali,mesa
+TRV-02,P1,jogo,Travellers,primeira-jogavel,Adreno 610,Vulkan,6,1570x720,Balanced,menu+gameplay,touch,sem-prova,,0,fluxo completo Adreno,mesa
+DRE-01,P0,jogo,Dressmaker,primeira-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,padrao,costura-touch,touch,sem-prova,tablet Mali previsto precisao toque,10,prova costura sem facilitar/endurecer,mesa
+DRE-02,P1,jogo,Dressmaker,primeira-jogavel,Adreno 610,Vulkan,6,1570x720,padrao,costura-touch,touch,sem-prova,,0,fluxo completo Adreno,mesa
+EDI-01,P0,jogo,Editor,0.9.6-qa,qualquer,qualquer,4,pequena/paisagem/fonte1.3x,-,confirmacao+teclado,touch+TalkBack,especificada,QA compilada icones/acessibilidade sem prints,40,prints reais multi-tamanho + aprovacao Blackfox,mesa
+EDI-02,P0,jogo,Editor,0.9.6-qa,qualquer,qualquer,4,qualquer,-,importar-editar-jogar-continuar,touch,especificada,fluxo Carregar Importar/Exportar definido,30,slot descartavel ponta a ponta,mesa
+EDI-03,P1,jogo,Editor,0.9.6-qa,qualquer,qualquer,4,qualquer,-,abertura,touch,relatada,Bug 57 fecha ao abrir causa nao provada,40,diagnostico aparelho afetado + relator confirma,relator
+FUT-01,P0,jogo,Futuros,antes-anunciar,base-P0,Vulkan/GLES3,4-12,variada,padrao,fluxo-completo,touch+controle,especificada,Punch Club 2 fila atras Drunken sem inventario,0,P0 completo antes de anunciar,mesa
+P1-01,P1,base,todos,lancamento-maior,Mali-G615/G720,Vulkan,8,1080p+,Ultra,gameplay-pesado,touch,diagnosticada,Motorola Mali-G615 GK2 sessoes longas swap alto,60,repetir versao atual + G720 sem prova,comunidade
+P1-02,P1,base,todos,lancamento-maior,Mali-G77/G78,Vulkan,8,1080p+,Quality,gameplay-pesado,touch,sem-prova,,0,relator ou fazenda,comunidade
+P1-03,P1,base,todos,lancamento-maior,Adreno 504/618/650,GLES3/Vulkan,3-6,720p/1080p,Light/Balanced,gameplay,touch,diagnosticada,Nokia 504 + Samsung 650 GK2,50,versao atual + piso 3GB,comunidade
+P1-04,P1,base,todos,lancamento-maior,Adreno 730,OpenGLES3,8,2960x1848,Light,gameplay,touch,diagnosticada,tablet SM-X906B GK2,60,proporcao tela grande versao atual,comunidade
+P1-05,P1,base,todos,lancamento-maior,qualquer,qualquer,3,720p,Light,gameplay,touch,relatada,Nokia 3.2 3GB abaixo minimo confortavel,50,definir piso honesto com medicao,comunidade
+P1-06,P1,base,todos,lancamento-maior,qualquer,qualquer,6,90/120Hz,padrao,gameplay,touch,especificada,cap Hz corrigida fonte GK2,30,provar sem FPS acima painel,mesa
+P1-07,P1,base,todos,lancamento-maior,qualquer,qualquer,4,4:3,padrao,UI,touch,especificada,,0,sem corte/stretch fechar visivel,mesa
+P1-08,P1,base,todos,lancamento-maior,qualquer,qualquer,4,21:9,padrao,UI,touch,especificada,,0,safe area/cutout sem overlap,mesa
+P1-09,P1,base,todos,lancamento-maior,qualquer,qualquer,4,qualquer,padrao,gameplay,controle-xbox,especificada,,0,mapeamento/icones/remap fisico,mesa
+P1-10,P1,base,todos,lancamento-maior,qualquer,qualquer,4,qualquer,padrao,gameplay,controle-playstation,especificada,,0,mapeamento/icones/remap fisico,mesa
+P1-11,P1,base,todos,lancamento-maior,qualquer,qualquer,4,qualquer,padrao,gameplay,controle-generico,especificada,,0,tipo identificado + remap fisico,mesa
+P1-12,P1,base,todos,lancamento-maior,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,sessao-35min,touch,especificada,swap/throttling medidos parcial,40,sessao longa mesma rota temperatura,mesa
+P1-13,P1,base,GK2,proxima,Adreno 610,Vulkan,6,1570x720,Balanced,tela-desligada-retorno,touch,corrigida-fonte,pause/screen-off deferido RC101 sem log exit,50,30s tela desligada x3 logcat/exit/FPS,mesa
+P1-14,P1,base,todos,lancamento-maior,qualquer,qualquer,4,qualquer,padrao,save-avancado,touch,especificada,,0,save avancado + save relator sem perda,mesa
+P1-15,P1,base,todos,lancamento-maior,Mali-G52,OpenGLES3,4,1600x720,Light,gameplay,touch,sem-prova,Galaxy A06 piso brasileiro referencia,0,relator A06/Moto G05 diagnostico completo,comunidade
+P1-16,P1,base,todos,lancamento-maior,Mali-G57,OpenGLES3,4,720x1600@90,Light,gameplay,touch,sem-prova,Galaxy A06 5G piso atual 90Hz referencia,0,relator diagnostico completo,comunidade
+P2-01,P2,varredura,todos,quando-necessario,PowerVR/Xclipse,GLES3/Vulkan,4-8,variada,Light/Balanced,abertura+render,touch,sem-prova,fazendas catalogadas sem conta contratada,0,Firebase cota gratis ou Samsung RTL,mesa
+P2-02,P2,varredura,todos,quando-necessario,multiplas,multiplas,3-12,variada,padrao,crash-abertura,touch,sem-prova,,0,varredura 100+ modelos so bug sem comunidade,mesa
+P2-03,P2,varredura,todos,quando-necessario,multiplas,multiplas,3-12,variada,padrao,render-visual,touch,sem-prova,,0,comparacao visual por GPU,mesa
+P2-04,P2,varredura,todos,quando-necessario,multiplas,multiplas,3-12,variada,padrao,longa-duracao,touch,sem-prova,,0,throttling/memoria em fazenda,mesa
