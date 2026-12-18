@@ -1,0 +1,16 @@
+celula,prioridade,familia_gpu,api,ram_gb,tela,preset,cena,entrada,jogo,versao,estado,evidencia,pendencia
+P0-1,P0,Mali-G57,OpenGLES3,4,1340x800,Balanced,gameplay,touch,GK2,RC101,provada-mesa,tablet SM-X133 confortavel,medicao comparada pos-correcao GPU
+P0-2,P0,Mali-G57,Vulkan,4,1340x800,Light,gameplay,touch,GK2,RC94,medida,diagnostico tablet,comparar GLES3 mesma rota
+P0-3,P0,Adreno 610,Vulkan,6,1570x720,Balanced/Ultra,gameplay,touch,GK2,RC101,provada-mesa,realme C85,validacao comunidade
+P0-4,P0,Adreno 610,OpenGLES3,6,1570x720,Balanced,gameplay,touch,GK2,,pendente,,mesma rota do P0-3
+P0-5,P0,Mali-G610,Vulkan,8,2712x1220,Ultra,cidade-noite,touch,GK2,RC101,regressao-relatada,Clark ~19 FPS gargalo GPU,APK teste + confirmacao Clark
+P0-6,P0,Mali-G610,OpenGLES3,8,2712x1220,Ultra,cidade-noite,touch,GK2,RC101,pendente,,teste isolado pedido ao Clark
+P0-7,P0,Mali-G52,OpenGLES3,4,1600x720,Light/Balanced,gameplay,touch,GK1,0.3.39,relatada,Redmi 9 Bug 63,diagnostico pos-congelamento
+P0-8,P0,Mali-G68,OpenGLES3/Vulkan,8,2400x1080,Quality,gameplay,touch,GK2,RC93,medida,diagnostico comunidade,versao atual
+P0-9,P0,Adreno 710/730,Vulkan,8,2400x1080+,Quality/Ultra,gameplay,touch,GK2,RC85,medida,diagnosticos HONOR/tablet,versao atual
+P0-10,P0,Adreno 825+,Vulkan,12,2772x1280,Ultra,gameplay,touch,GK2,RC85,medida,diagnosticos Xiaomi,versao atual
+P0-11,P0,PowerVR GE8320/BXM,OpenGLES3,4,720p/1080p,Light/Balanced,gameplay,touch,todos,,sem-prova,,relator ou fazenda nuvem
+P0-12,P0,Xclipse,Vulkan/OpenGLES3,8,1080p,Balanced,gameplay,touch,todos,,sem-prova,,relator Samsung ou Remote Test Lab
+D-01,P0,Mali-G57,OpenGLES3,4,1340x800,Balanced,mapa+duelo+video,touch+controle,Drunken,RC1-teste,sem-prova-aparelho,matriz 40 especificada,provar celulas Drunken
+D-02,P0,Adreno 610,Vulkan,6,1570x720,Balanced,mapa+duelo+video,touch+controle,Drunken,RC1-teste,sem-prova-aparelho,matriz 40 especificada,provar celulas Drunken
+E-01,P0,qualquer,qualquer,4,pequena/paisagem/fonte1.3x,-,confirmacao+teclado,touch+TalkBack,Editor,0.9.6-qa,pendente,QA compilada sem prints,prints reais + aprovacao Blackfox
