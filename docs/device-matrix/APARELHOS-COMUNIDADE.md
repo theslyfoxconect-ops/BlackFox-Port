@@ -7,6 +7,7 @@ Um aparelho = uma linha (`device_id` estável). Evidência nova soma na mesma li
 | device_id | Aparelho | GPU | Tela | Evidência acumulada | Células |
 | --- | --- | --- | --- | --- | --- |
 | mesa-c85 | realme C85 (RMX5566) | Adreno 610 | 1570×720 | GK2 RC97–RC101 render proporcional; CRACK RC22 instalou; editor | P0-03, CRACK-01 |
+| mesa-edge-blackfox | motorola edge (Edge do Blackfox) | Adreno 620 | 1080×2340@90 | Android 16, RAM ~6 GB, conectado 19/12/2026; prova DGR pendente. Não confundir com Edge 60 Fusion Mali-G615 da comunidade | DRU-09 |
 | mesa-smx133 | Samsung SM-X133 (tablet) | Mali-G57 MC2 | 1340×800@90 | GK2 Balanced+GLES3 confortável, Ultra limite, swap alto; Drunken RC1 parcial com divergências, **não aprovada** | P0-01/02, DRU-01/02/06 |
 
 ## Comunidade

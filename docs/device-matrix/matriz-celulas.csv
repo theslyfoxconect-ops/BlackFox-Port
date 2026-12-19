@@ -33,6 +33,7 @@ DRU-05,P0,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,720p/1080p,padrao,video-or
 DRU-06,P0,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,config+pause,touch,relatada,tablet config/pause esqueleto nao original,50,integrar telas originais + retestar,mesa
 DRU-07,P1,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,save-continuar,touch,especificada,,0,save/reabrir/continuar sem perda,mesa
 DRU-08,P1,jogo,Drunken,RC-jogavel,qualquer,qualquer,4,qualquer,padrao,gameplay,controle,especificada,controle modelo/testes 0 validado aparelho,30,Xbox/PlayStation/generico fisico,mesa
+DRU-09,P0,jogo,Drunken,RC-jogavel,Adreno 620,Vulkan/GLES3,6,2340x1080@90,Balanced,splash+menu+duelo+exploracao+video,touch,especificada,Edge do Blackfox motorola edge Android 16 Adreno 620 RAM ~6GB tela 1080x2340 90Hz conectado 19/12/2026; nao confundir com Edge 60 Fusion Mali-G615 da comunidade; prova DGR pendente,0,abrir DGR no Edge mesma rota prints proporcao/moldura sem recorte FPS PSS temperatura Vulkan e GLES3,mesa
 TRV-01,P0,jogo,Travellers,primeira-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,Balanced,menu+gameplay,touch,sem-prova,menu real reconstruido sem prova Mali jogavel,20,nao anunciar sem celula Mali,mesa
 TRV-02,P1,jogo,Travellers,primeira-jogavel,Adreno 610,Vulkan,6,1570x720,Balanced,menu+gameplay,touch,sem-prova,,0,fluxo completo Adreno,mesa
 DRE-01,P0,jogo,Dressmaker,primeira-jogavel,Mali-G57,OpenGLES3,4,1340x800@90,padrao,costura-touch,touch,sem-prova,tablet Mali previsto precisao toque,10,prova costura sem facilitar/endurecer,mesa

@@ -8,7 +8,7 @@ Somente matrizes e documentação, com fontes e atribuição. Sem arquivos de jo
 
 [`matriz-celulas.csv`](matriz-celulas.csv) é a fonte canônica das células. Os documentos Markdown explicam e resumem; em divergência de contagem/estado, vale o CSV. Não duplicar célula em texto solto: criar linha no CSV com ID estável e referenciar o ID.
 
-**Painel (18/12/2026, otimização v1.1):** 62 células — P0 32, P1 26, P2 4. Estados: especificada 22, sem-prova 13, diagnosticada 8, relatada 7, corrigida-fonte 6, validada-aparelho 3, regressão-relatada 2, confirmada-relator 1. Especificação não é prova.
+**Painel (19/12/2026, v1.2 Edge):** 63 células — P0 33, P1 26, P2 4. Estados: especificada 23, sem-prova 13, diagnosticada 8, relatada 7, corrigida-fonte 6, validada-aparelho 3, regressão-relatada 2, confirmada-relator 1. Especificação não é prova.
 
 ## Arquivos
 
@@ -32,3 +32,4 @@ Somente matrizes e documentação, com fontes e atribuição. Sem arquivos de jo
 - Atualizar CSV a cada lançamento, diagnóstico novo relevante ou confirmação de relator; depois ajustar o painel acima pela contagem do CSV.
 - Aparelho novo entra deduplicado em `APARELHOS-COMUNIDADE.md` com `device_id` estável; evidências novas somam na mesma linha.
 - Changelog da matriz: v1.0 base coletada/publicada 18/12/2026; v1.1 otimização 18/12/2026 — CSV expandido P0/P1/P2 e por jogo, estados controlados, diagnóstico com completude, gate de lançamento, lacunas priorizadas e aparelhos deduplicados com evidências do dia (Bug 65/66, fornalha, tablet Drunken parcial).
+- v1.2 Edge 19/12/2026 — célula DRU-09: Edge do Blackfox (motorola edge, Android 16, Adreno 620, RAM ~6 GB, 1080×2340@90), prova DGR pendente; não confundir com Motorola Edge 60 Fusion Mali-G615 da comunidade.

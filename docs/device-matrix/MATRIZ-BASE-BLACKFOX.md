@@ -23,7 +23,7 @@ Estrutura única para GK1, GK2, CRACK, Drunken, Travellers Rest, Dressmaker, edi
 
 ## Prioridades
 
-- **P0 (32 células):** base de 12 famílias/APIs + pacotes críticos por jogo. Toda versão para a comunidade passa pelo P0 do seu jogo e declara lacuna do restante (ver [`GATE-LANCAMENTO.md`](GATE-LANCAMENTO.md)).
+- **P0 (33 células):** base de 12 famílias/APIs + pacotes críticos por jogo. Toda versão para a comunidade passa pelo P0 do seu jogo e declara lacuna do restante (ver [`GATE-LANCAMENTO.md`](GATE-LANCAMENTO.md)).
 - **P1 (26 células):** antes de lançamento maior — famílias vizinhas, telas extremas, controles físicos, sessão longa, tela desligada, save avançado/do relator, piso brasileiro atual.
 - **P2 (4 células):** varredura em fazenda na nuvem, só quando a comunidade não cobre o modelo/família do bug.
 
@@ -34,7 +34,7 @@ Estrutura única para GK1, GK2, CRACK, Drunken, Travellers Rest, Dressmaker, edi
 | GK2 | GK2-01…06 | Bug 65 Mali-G610 noite, Bug 66 memória 4 GB, fornalha 46 receitas, cap por Hz, bandeira tutorial, igreja/lago |
 | GK1 | GK1-01…04 | Bug 63 Mali-G52/taverna, botões tablet 72dp, névoa/tab/textos, compartilhar save |
 | CRACK | CRACK-01…04 | Gameplay C85, painel 4:3, LAN/teclado, controle físico |
-| Drunken | DRU-01…08 | Splash/menu, duelo, exploração, Adreno, vídeo original, config/pause originais, save, controle. Tablet RC1 parcial e **não aprovada** |
+| Drunken | DRU-01…09 | Splash/menu, duelo, exploração, Adreno, vídeo original, config/pause originais, save, controle e Edge Adreno 620 1080×2340@90 (DRU-09, prova pendente). Tablet RC1 parcial e **não aprovada** |
 | Travellers / Dressmaker | TRV-01…02, DRE-01…02 | Nenhum anúncio sem célula Mali jogável |
 | Editor | EDI-01…03 | Acessibilidade extrema, fluxo importar→editar→jogar→continuar, Bug 57 |
 | Futuros | FUT-01 | Punch Club 2 e próximos: P0 completo antes de anunciar |
